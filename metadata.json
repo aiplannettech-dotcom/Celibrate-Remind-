@@ -1,0 +1,6 @@
+{
+  "name": "Celebrate & Remind",
+  "description": "All-in-one reminder tracker for birthdays, anniversaries, special occasions, bills, medicines, and personal tasks with smart countdowns and local notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

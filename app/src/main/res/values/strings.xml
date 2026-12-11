@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Celebrate &amp; Remind</string>
+    <string name="notification_channel_celebration_name">Celebrations &amp; Reminders</string>
+    <string name="notification_channel_celebration_desc">Scheduled notifications for birthdays, anniversaries, events, and tasks</string>
+    <string name="notification_channel_silent_name">Quiet Reminders</string>
+    <string name="notification_channel_silent_desc">Reminder alerts with custom sound and vibration preferences</string>
+</resources>
